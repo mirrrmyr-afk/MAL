@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lingo Hospitality</title>
+</head>
+<body>
+<h1>🏨 Lingo Hospitality</h1>
+<p>Mi primera app de inglés y alemán para hotelería.</p>
+</body>
+</html>
